@@ -72,6 +72,6 @@ jobs:
             select(. == null or . == "null"))' \
           snyk.sarif > snyk-upload.sarif
     - name: Upload result to GitHub Code Scanning
-      uses: github/codeql-action/upload-sarif@7211b7c8077ea37d8641b6271f6a365a22a5fbfa # v4.36.0
+      uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
       with:
         sarif_file: snyk-upload.sarif
